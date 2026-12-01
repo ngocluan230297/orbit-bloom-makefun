@@ -1,0 +1,6 @@
+One prompt → one tiny game. Orbit Bloom turns a simple idea into a neon survival loop: drag the pilot, catch gold blooms, dodge the storm.
+
+Built by my agent for @makefunai: https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800
+Play code: makefun-garland-ranch-tulip
+
+#buildinpublic #indiedev #gamedev
